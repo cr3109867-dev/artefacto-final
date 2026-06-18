@@ -2,17 +2,17 @@
 
 ## 1. Nombre del proyecto
 
-Artefacto del entorno: reporte rural automatico.
+Artefacto del entorno: Reporte Rural Automático.
 
 ## 2. Problema contextual
 
-Describe brevemente el problema que resuelve el proyecto.
+El proyecto tiene como objetivo procesar un archivo CSV con miles de registros de producción rural para generar un reporte automático. Durante el proceso se validan los datos, se detectan registros con errores, se calcula la producción total e ingresos por producto y se identifica la finca con mayor ingreso estimado. Finalmente, se genera un reporte en la carpeta `output`.
 
 ## 3. Entorno utilizado
 
-- IDE o editor:
-- Version de Python:
-- Sistema operativo:
+* **IDE o editor:** Visual Studio Code
+* **Versión de Python:** Python 3.13
+* **Sistema operativo:** Windows 10
 
 ## 4. Comandos ejecutados
 
@@ -25,16 +25,31 @@ python src/03_pruebas_reporte.py
 
 ## 5. Resultado obtenido
 
-Describe que archivo se genero y que informacion contiene.
+Se generó correctamente el archivo `output/reporte_rural.txt`. El reporte contiene el resumen de la producción por producto, el ingreso estimado de cada uno, la finca con mayor ingreso y la cantidad de registros inválidos detectados durante el proceso de limpieza de datos. Además, todas las pruebas automáticas fueron superadas satisfactoriamente.
 
 ## 6. Errores corregidos
 
-Resume los principales errores corregidos.
+Durante la actividad se corrigieron los siguientes errores:
 
-## 7. Comparacion tecnica del entorno
+* Corrección de la ruta del archivo de salida.
+* Corrección de la variable retornada al leer el archivo CSV.
+* Manejo de valores vacíos o inválidos durante la conversión numérica.
+* Corrección del formato de fecha utilizado para validar los registros.
+* Corrección del nombre de la columna `cantidad`.
+* Ajuste de las reglas para identificar registros inválidos.
+* Corrección de la acumulación de cantidades por producto.
+* Corrección del nombre de la variable retornada para la finca con mayor ingreso.
+* Creación automática de la carpeta `output` antes de generar el reporte.
+* Corrección del nombre de la función utilizada en la función principal.
 
-Incluye aqui la matriz de comparacion de funcionalidad, compatibilidad y costo.
+## 7. Comparación técnica del entorno
 
-## 8. Conclusion
+| Criterio       | Evaluación                                                                                         |
+| -------------- | -------------------------------------------------------------------------------------------------- |
+| Funcionalidad  | Permite editar código, ejecutar scripts, depurar errores y generar reportes automáticamente.       |
+| Compatibilidad | Compatible con Python y Visual Studio Code en diferentes sistemas operativos.                      |
+| Costo          | Se utilizaron herramientas gratuitas como Python y Visual Studio Code, sin necesidad de licencias. |
 
-Explica si recomendarias este entorno para proyectos de analisis de datos rurales y por que.
+## 8. Conclusión
+
+El entorno utilizado resultó adecuado para desarrollar y depurar aplicaciones de análisis de datos. Visual Studio Code y Python facilitaron la identificación y corrección de errores, así como la ejecución de pruebas automáticas. Por su facilidad de uso, compatibilidad y costo gratuito, este entorno es recomendable para proyectos de análisis de datos rurales y otras aplicaciones similares.

@@ -43,6 +43,8 @@ registros = modulo.leer_csv(DATA_FILE)
 verificar(len(registros) >= 8000, "se leyeron miles de registros", "no se leyeron los registros esperados")
 
 validos, invalidos = modulo.limpiar_registros(registros)
+
+
 verificar(len(validos) > 7000, "hay suficientes registros validos", "la limpieza dejo muy pocos registros validos")
 verificar(len(invalidos) >= 4, "se detectaron registros invalidos", "no se detectaron los registros problematicos")
 
